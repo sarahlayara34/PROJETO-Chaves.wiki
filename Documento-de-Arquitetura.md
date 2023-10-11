@@ -5,5 +5,11 @@ Este documento possui como finalidade a elucidação das questões relacionadas 
 Esta página documenta os assuntos relacionados as visões dos casos de uso dos usuários.
 
 # Visão dos Casos de Uso
-![casosdeuso (2)](https://github.com/sarahlayara34/problema/assets/129609198/cd5a2ed8-3283-44cb-b1de-d427a38f8a3e)
+![casosdeuso (3)](https://github.com/sarahlayara34/problema/assets/129609198/8720d3a9-b36e-43d6-ac15-6997faef07de)
+
 ## 2.1 Atores de Casos de Uso
+| Ator  | Funcionalidade |
+| ------------- | ------------- |
+| Usuário  | O usuário irá receber, transferir, localizar e transferir a posse da chave.   |
+| Coordenador  | O Coordenador, além de ser um usuário, poderá autorizar a posse da chave  |
+| Porteiro  | O porteiro é responsável por manter a chave e pelo gerenciamento  |
