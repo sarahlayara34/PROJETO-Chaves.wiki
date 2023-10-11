@@ -5,4 +5,5 @@ Este documento possui como finalidade a elucidação das questões relacionadas 
 Esta página documenta os assuntos relacionados as visões dos casos de uso dos usuários.
 
 # Visão dos Casos de Uso
-![Diagrama de Usos](https://drive.google.com/file/d/1h7UJSdm_Yuy5orCuMuSF-oURmPRSZcMt/view?usp=sharing)
+![casosdeuso (2)](https://github.com/sarahlayara34/problema/assets/129609198/cd5a2ed8-3283-44cb-b1de-d427a38f8a3e)
+## 2.1 Atores de Casos de Uso
