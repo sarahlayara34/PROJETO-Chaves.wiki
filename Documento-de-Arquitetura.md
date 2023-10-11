@@ -5,3 +5,4 @@ Este documento possui como finalidade a elucidação das questões relacionadas 
 Esta página documenta os assuntos relacionados as visões dos casos de uso dos usuários.
 
 # Visão dos Casos de Uso
+![Diagrama de Usos](https://drive.google.com/file/d/1h7UJSdm_Yuy5orCuMuSF-oURmPRSZcMt/view?usp=sharing)
