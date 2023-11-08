@@ -1,10 +1,14 @@
 # 1. Introdução
 ## 1.1 Propósito
-Depois de escutar os funcionários do IFPI Campus Angical descreverem o procedimento de distribuição de chaves para laboratórios, estamos empenhados em compreender as questões que estão surgindo e encontrar as soluções necessárias para aprimorar o processo.
+O documento tem como finalidade a organização das características do projeto de entrega das chaves para a solução do IFPI Campus Angical-PI.
 ## 1.2 Escopo
+O documento tem como objetivo atender às demandas de controle das chaves, especificamente no que diz respeito à gestão do laboratório e à entrega das chaves. Esta iniciativa visa aprimorar a eficiência e confiabilidade das operações relacionadas ao uso do laboratório, garantindo um melhor acompanhamento..
+ Os alunos do IFPI Campus Angical estão desenvolvendo um  software que substituirá a forma anteriormente que seria manualmente. A característica fundamental desse novo software será o acompanhamento, assegurando que as informações sobre com quem está a chave. 
 ## 1.3 Visão geral 
+Este documento apresenta uma descrição abrangente das características do software que será desenvolvido, esclarecendo os desafios que levaram a criação desta solução em software. A estrutura deste documento é a seguinte: inicialmente é especificado qual problema motivou o desenvolvimento da solução, em seguida as partes interessadas são descritas, e por fim todos os recursos, restrições e requisitos do produto são apresentados.
 # 2. Posição
 ## 2.1 Oportunidade de negócios
+A implementação do sistema Wed contribuirá consideravelmente para aprimorar o monitoramento das chaves, resultando em benefícios substanciais para os educadores. Esse sistema pode ser aplicado com eficácia em instituições de ensino, empresas e restaurantes, otimizando suas operações.
 ## 2.2 Instrução de problema
 |**O problema seria...**  | **Controle das chaves** |
 | ------------- | ------------- |
@@ -34,4 +38,5 @@ Depois de escutar os funcionários do IFPI Campus Angical descreverem o procedim
 
 # 4. Visão geral do produto
 ## 4.1 Perspectiva do produto
+O sistema irá oferecer uma maneira informatizada e eficiente de controlar a entrada e saída das chaves, utilizando —-------------------------.Cada responsável terá acesso com quem vai esta, que fornecerá informações como: nome com quem está com a posse das chaves, informações sobre o docente(endereço, número do telefone, matrícula e o e-mail).
 
