@@ -14,5 +14,5 @@ Esta página documenta os assuntos relacionados as visões dos casos de uso dos 
 | Coordenador  | O Coordenador, além de ser um usuário, poderá autorizar a posse da chave  |
 | Porteiro  | O porteiro é responsável por manter a chave e pelo gerenciamento  |
 ## Visão Lógica
-# 3.1 Classe
+## 3.1 Classe
 ![classes2](https://github.com/sarahlayara34/problema/assets/129609198/9431ebd4-7273-4f22-b59a-a3f0f07b3a3f)
