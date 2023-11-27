@@ -13,6 +13,19 @@ Esta página documenta os assuntos relacionados as visões dos casos de uso dos 
 | Usuário  | O usuário irá receber, transferir, localizar e transferir a posse da chave.   |
 | Coordenador  | O Coordenador, além de ser um usuário, poderá autorizar a posse da chave  |
 | Porteiro  | O porteiro é responsável por manter a chave e pelo gerenciamento  |
+
+#2.2 Descrição de Casos de Uso
+| Casos de Uso  | Descrição |
+| ------------- | ------------- | 
+| UC01 - Cadastrar|  Registrar informações dos usuários que estão com as chaves  | 
+| UC02 - Autorização| Permitir cadastrar posse de chave sob consentimento de um Coordenador  | 
+| UC03 - Localizar|  Identificar usuário com posse da chave | 
+| UC04 - Transferir | Passar posse da chave para outro usuário | 
+| UC05 - Notificar | Sinalizar usuário, quando o horário limite da entregar tiver excedido / limite  | 
+
+
+
+
 # Visão Lógica
 ## 3.1 Classe
 ![classes2](https://github.com/sarahlayara34/problema/assets/129609198/9431ebd4-7273-4f22-b59a-a3f0f07b3a3f)
