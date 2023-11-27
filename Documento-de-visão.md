@@ -38,5 +38,5 @@ A implementação do sistema Wed contribuirá consideravelmente para aprimorar o
 
 # 4. Visão geral do produto
 ## 4.1 Perspectiva do produto
-O sistema irá oferecer uma maneira informatizada e eficiente de controlar a entrada e saída das chaves, utilizando —-------------------------.Cada responsável terá acesso com quem vai esta, que fornecerá informações como: nome com quem está com a posse das chaves, informações sobre o docente(endereço, número do telefone, matrícula e o e-mail).
+O sistema irá oferecer uma maneira informatizada e eficiente de controlar a entrada e saída das chaves, utilizando um sistema de controle de chaves-.Cada responsável terá acesso com quem vai esta, mantendo informações sobre os usuários, como nome com quem está com a posse das chaves, informações sobre o docente(endereço, número do telefone, matrícula e o e-mail).
 
