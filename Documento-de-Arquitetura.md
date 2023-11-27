@@ -4,7 +4,7 @@ Este documento possui como finalidade a elucidação das questões relacionadas 
 ## 1.2 Escopo
 Esta página documenta os assuntos relacionados as visões dos casos de uso dos usuários.
 
-# Visão dos Casos de Uso
+# 2.Visão dos Casos de Uso
 ![casosdeuso (3)](https://github.com/sarahlayara34/problema/assets/129609198/8720d3a9-b36e-43d6-ac15-6997faef07de)
 
 ## 2.1 Atores de Casos de Uso
