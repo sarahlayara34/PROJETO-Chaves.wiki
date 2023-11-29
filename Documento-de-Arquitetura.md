@@ -38,7 +38,16 @@ Esta página documenta os assuntos relacionados as visões dos casos de uso dos 
 
 
 ## 3.2.2 Lógica das Responsabilidades
- Classe: Posse                                                 
- Responsabilidade: cadastrar() - Cadastrar a posse de uma chave para um usuário.
+ **Classe**: Posse                                                 
+ **Responsabilidade**: cadastrar() - Cadastrar a posse de uma chave para um usuário.
+* Criar um objeto usuário com os dados repassados.
+* Criar um objeto chave com os dados repassados.
+* Verificar se o usuário existe
+* Verificar se a chave existe
+* Verificar se a chave está disponível
+* Verificar autorização do usuário para posse da chave
+
+**Responsabilidade**: Em aberto() - Cadastrar a posse de uma chave para um usuário.
+* 
 
 
