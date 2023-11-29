@@ -37,7 +37,7 @@ Esta página documenta os assuntos relacionados as visões dos casos de uso dos 
 
 
 ## 3.2.2 Lógica das Responsabilidades
- Classe: Posse
+ Classe: Posse                                                 
  Responsabilidade: cadastrar() - Cadastrar a posse de uma chave para um usuário.
 
 
