@@ -33,9 +33,8 @@ Esta página documenta os assuntos relacionados as visões dos casos de uso dos 
 ## 3.2 Colaboração entre Classes
   O objetivo deste tópico é apresentar as principais colaborações entre as classes para executar suas funções dentro do sistema.
 ## 3.2.1 Cartão CRC
-![Captura de tela de 2023-11-29 09-33-53](https://github.com/sarahlayara34/PROJETO-Chaves/assets/129609198/a4eb9c23-c5c1-44f5-8297-074b889204a3)
 
-
+![Captura de tela de 2023-11-29 09-52-06](https://github.com/sarahlayara34/PROJETO-Chaves/assets/144694344/7e13ea1d-2ab1-4696-bdc1-90b1efcec874)
 
 ## 3.2.2 Lógica das Responsabilidades
  **Classe**: Posse                                                 
@@ -48,6 +47,8 @@ Esta página documenta os assuntos relacionados as visões dos casos de uso dos 
 * Verificar autorização do usuário para posse da chave
 
 **Responsabilidade**: Em aberto() - Cadastrar a posse de uma chave para um usuário.
-* 
+* Verificar as posses sem data de devolução
+* Criar uma lista de posses em abertos
+* Mostrar a posse do usuario
 
 
