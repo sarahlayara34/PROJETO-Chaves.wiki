@@ -29,3 +29,7 @@ Esta página documenta os assuntos relacionados as visões dos casos de uso dos 
 # 3.Visão Lógica
 ## 3.1 Classe
 ![classes2](https://github.com/sarahlayara34/problema/assets/129609198/9431ebd4-7273-4f22-b59a-a3f0f07b3a3f)
+
+## 3.2 Colaboração entre Classes
+
+
