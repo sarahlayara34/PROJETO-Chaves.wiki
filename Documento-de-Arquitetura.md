@@ -52,3 +52,19 @@ Esta página documenta os assuntos relacionados as visões dos casos de uso dos 
 * Mostrar a posse do usuario
 
 
+**Responsabilidade**: notificar() - Enviar aviso para o usuário sobre a posse da chave.
+* Mostrar as informações do Usuário que contém a posse
+* Mostrar as informações da chave 
+
+**Responsabilidade**: transferir() - Transferir a chave para outro usuário.
+* Verificar se o usuário existe
+* Verificar se a posse existe
+* Retirar a posse do usuário
+* Cadastrar()
+**Responsabilidade**: pesquisar() - Pesquisar a posse.
+* Verificar se a chave existe
+* Mostrar as informações da chave 
+* Mostrar as informações do Usuário que contém a posse
+
+
+
