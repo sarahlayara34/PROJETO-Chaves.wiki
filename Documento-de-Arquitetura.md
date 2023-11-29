@@ -33,6 +33,7 @@ Esta página documenta os assuntos relacionados as visões dos casos de uso dos 
 ## 3.2 Colaboração entre Classes
   O objetivo deste tópico é apresentar as principais colaborações entre as classes para executar suas funções dentro do sistema.
 ## 3.2.1 Cartão CRC
+![Captura de tela de 2023-11-29 09-27-51](https://github.com/sarahlayara34/PROJETO-Chaves/assets/129609198/5ca65a24-d2e9-4694-b2c7-97a7fac31e95)
 
 
 ## 3.2.2 Lógica das Responsabilidades
