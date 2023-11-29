@@ -31,5 +31,12 @@ Esta página documenta os assuntos relacionados as visões dos casos de uso dos 
 ![classes2](https://github.com/sarahlayara34/problema/assets/129609198/9431ebd4-7273-4f22-b59a-a3f0f07b3a3f)
 
 ## 3.2 Colaboração entre Classes
+  O objetivo deste tópico é apresentar as principais colaborações entre as classes para executar suas funções dentro do sistema.
+## 3.2.1 Cartão CRC
+
+
+## 3.2.2 Lógica das Responsabilidades
+ Classe: Posse
+ Responsabilidade: cadastrar() - Cadastrar a posse de uma chave para um usuário.
 
 
